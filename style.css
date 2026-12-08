@@ -177,6 +177,12 @@ footer {
   display: block;
 }
 
+.contactTable tr.serviceLink {
+  border-bottom: none;
+  margin-top: 20px;
+  display: block;
+}
+
 #close {
   order: 3;
   display: flex;
