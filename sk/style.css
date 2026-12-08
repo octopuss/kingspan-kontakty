@@ -175,9 +175,11 @@ footer {
 }
 
 .contactTable tr.serviceLink {
-  border-bottom: none;
-  margin-top: 20px;
   display: block;
+  border: 0;
+}
+.contactTable tr.serviceLink td {
+  padding-top: 20px;
 }
 
 #close {
